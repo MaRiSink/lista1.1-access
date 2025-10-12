@@ -1,0 +1,48 @@
+-----Zadanie 1
+SELECT * from gracze
+ ORDER BY wiek
+ ASC;
+
+
+-----Zadanie 2
+SELECT
+*
+FROM
+gry
+ORDER BY nazwa;
+
+
+-----Zadanie 3
+SELECT
+wiek, nazwisko, imie
+FROM gracze
+ORDER BY wiek DESC;
+
+
+-----Zadanie 4
+SELECT
+id_gry, stan, ocena
+FROM oceny
+ORDER BY ocena 
+ASC;
+
+
+-----Zadanie 5
+SELECT
+stan, ocena, id_gracza
+FROM oceny
+ORDER BY id_gracza DESC;
+
+
+-----Zadanie 6
+SELECT
+id_gracza, nazwisko, imie, 
+FROM gracze
+ORDER BY nazwisko, imie;
+
+
+-----Zadanie 7
+SELECT
+id_gry, kategoria, nazwa
+FROM gry
+ORDER BY kategoria DESC, nazwa DESC;
